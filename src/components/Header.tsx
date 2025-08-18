@@ -25,7 +25,7 @@ const Header: React.FC = () => {
       {/* Background Image with Overlay */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: 'url("/src/assets/background.jpg")' }}
+        style={{ backgroundImage: 'url("/background.jpg")' }}
       />
       <div className="absolute inset-0 bg-white/85 backdrop-blur-[0.5px]" />
 
