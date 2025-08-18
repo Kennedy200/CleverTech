@@ -155,7 +155,7 @@ Message: ${formData.message}`
                       href="mailto:hello@clevertech.agency"
                       className="text-gray-600 hover:text-green-600 transition-colors"
                     >
-                      hello@clevertech.agency
+                      kennedychigozie883@gmail.com
                     </a>
                   </div>
                 </div>
