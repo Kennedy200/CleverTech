@@ -6,32 +6,32 @@ const ServicesSection: React.FC = () => {
     {
       title: "Website Design & Development",
       description: "Custom responsive websites built with modern technologies and optimized for performance.",
-      image: "/src/assets/website-design.jpg",
+      image: "/website-design.jpg",
     },
     {
       title: "Web Applications",
       description: "Full-stack web applications with custom functionality tailored to your business needs.",
-      image: "/src/assets/web-applications.jpg",
+      image: "/web-applications.jpg",
     },
     {
       title: "Mobile Applications",
       description: "Native and cross-platform mobile apps that deliver exceptional user experiences.",
-      image: "/src/assets/mobile-applications.jpg",
+      image: "/mobile-applications.jpg",
     },
     {
       title: "E-commerce Solutions",
       description: "Complete online stores with payment integration, inventory management, and analytics.",
-      image: "/src/assets/e-commerce.jpg",
+      image: "/e-commerce.jpg",
     },
     {
       title: "Ongoing Maintenance & Support",
       description: "Continuous support, updates, and optimization to keep your digital solutions running smoothly.",
-      image: "/src/assets/maintenance-support.jpg",
+      image: "/maintenance-support.jpg",
     },
   ]
 
   return (
-    <section className="bg-white py-16 sm:py-24 lg:py-32">
+    <section id="services" className="bg-white py-16 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16 lg:mb-20">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">What We Do</h2>

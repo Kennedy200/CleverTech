@@ -1,25 +1,25 @@
 const TeamSection = () => {
   const teamMembers = [
     {
-      name: "Kennedy Gabriel",
+      name: "Kennedy",
       role: "CEO & Lead Developer",
     },
     {
-      name: "Erete Mitchell",
+      name: "Jane Doe",
       role: "UI/UX Designer",
     },
     {
-      name: "Emiola Amusu",
+      name: "Michael Smith",
       role: "Full Stack Developer",
     },
     {
-      name: "Effiong Bright",
+      name: "Sarah Lee",
       role: "Project Manager",
     },
   ]
 
   return (
-    <section className="py-20 px-4 bg-white">
+    <section id="team" className="py-20 px-4 bg-white">
       <div className="max-w-6xl mx-auto text-center">
         <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Meet the Team</h2>
         <p className="text-lg text-gray-600 mb-12 max-w-3xl mx-auto">

@@ -9,7 +9,7 @@ const TestimonialsSection = () => {
       name: "David Johnson",
       company: "TechFlow Solutions",
       project: "Business Analytics Dashboard",
-      image: "/src/assets/no7.png",
+      image: "/no7.png",
     },
     {
       id: 2,
@@ -18,7 +18,7 @@ const TestimonialsSection = () => {
       name: "Maria Rodriguez",
       company: "EcoLifestyle Store",
       project: "E-commerce Website",
-      image: "/src/assets/no9.png",
+      image: "/no9.png",
     },
     {
       id: 3,
@@ -27,7 +27,7 @@ const TestimonialsSection = () => {
       name: "Alex Chen",
       company: "StartupHub Incubator",
       project: "Corporate Website Redesign",
-      image: "/src/assets/no8.png",
+      image: "/no8.png",
     },
   ]
 

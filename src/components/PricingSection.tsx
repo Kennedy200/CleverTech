@@ -65,7 +65,7 @@ const PricingSection: React.FC = () => {
   }
 
   return (
-    <section className="bg-white py-16 sm:py-24 lg:py-32">
+    <section id="pricing" className="bg-white py-16 sm:py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Transparent Pricing</h2>
         <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto mb-12 sm:mb-16 lg:mb-20">
