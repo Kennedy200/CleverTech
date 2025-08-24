@@ -4,7 +4,7 @@ import type React from "react"
 import { Check } from "lucide-react"
 
 const PricingSection: React.FC = () => {
-  const whatsappNumber = "+2347057233318"
+  const whatsappNumber = "+2348083829831"
 
   const pricingPlans = [
     {

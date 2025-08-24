@@ -1,20 +1,28 @@
 const TeamSection = () => {
   const teamMembers = [
     {
-      name: "Kennedy",
-      role: "CEO & Lead Developer",
+      name: "Kennedy Gabriel",
+      role: "Co-Founder & Lead Engineer",
     },
     {
-      name: "Jane Doe",
-      role: "UI/UX Designer",
+      name: "Erete Mitchell",
+      role: "Founder & CEO",
     },
     {
-      name: "Michael Smith",
+      name: "Michael Oluwaseun",
       role: "Full Stack Developer",
     },
     {
-      name: "Sarah Lee",
+      name: "Amusu Tobilola",
       role: "Project Manager",
+    },
+    {
+      name: "Adebayo Olumide",
+      role: "Site Reliability Engineer",
+    },
+    {
+      name: "Chioma Nwankwo",
+      role: "Human Resources Manager",
     },
   ]
 
@@ -35,13 +43,20 @@ const TeamSection = () => {
           <cite className="text-green-600 font-semibold text-lg">- Kennedy</cite>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
           {teamMembers.map((member, index) => (
             <div key={index} className="text-center p-6 bg-gray-50 rounded-lg border border-gray-200">
               <h3 className="text-xl font-semibold text-gray-900 mb-2">{member.name}</h3>
               <p className="text-gray-600">{member.role}</p>
             </div>
           ))}
+        </div>
+
+        <div className="text-center">
+          <p className="text-lg text-gray-600 italic">
+            ...and many more talented professionals working behind the scenes to deliver exceptional results for our
+            clients.
+          </p>
         </div>
       </div>
     </section>

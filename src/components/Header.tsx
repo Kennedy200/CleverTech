@@ -11,6 +11,35 @@ const Header: React.FC = () => {
     setIsMenuOpen(!isMenuOpen)
   }
 
+  const handleSmoothScroll = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    e.preventDefault()
+    const targetId = href.replace("#", "")
+    const targetElement = document.getElementById(targetId)
+
+    if (targetElement) {
+      const headerHeight = 80 // Account for fixed header height
+      const targetPosition = targetElement.offsetTop - headerHeight
+
+      window.scrollTo({
+        top: targetPosition,
+        behavior: "smooth",
+      })
+    }
+
+    // Close mobile menu if open
+    if (isMenuOpen) {
+      setIsMenuOpen(false)
+    }
+  }
+
+  const handleStartProject = () => {
+    const message =
+      "Hello CleverTech! I'm interested in starting a new project and would like to discuss my requirements with your team."
+    const encodedMessage = encodeURIComponent(message)
+    const whatsappUrl = `https://wa.me/2348083829831?text=${encodedMessage}`
+    window.open(whatsappUrl, "_blank")
+  }
+
   const navItems = [
     { name: "Home", href: "#home" },
     { name: "Services", href: "#services" },
@@ -21,11 +50,11 @@ const Header: React.FC = () => {
   ]
 
   return (
-    <div className="min-h-screen relative">
+    <div id="home" className="min-h-screen relative">
       {/* Background Image with Overlay */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: 'url("/background.jpg")' }}
+        style={{ backgroundImage: 'url("background.jpg")' }}
       />
       <div className="absolute inset-0 bg-white/85 backdrop-blur-[0.5px]" />
 
@@ -46,7 +75,8 @@ const Header: React.FC = () => {
                   <a
                     key={item.name}
                     href={item.href}
-                    className="text-gray-700 hover:text-green-600 px-4 py-2 text-sm font-medium transition-all duration-300 hover:bg-green-50 rounded-lg relative group"
+                    onClick={(e) => handleSmoothScroll(e, item.href)}
+                    className="text-gray-700 hover:text-green-600 px-4 py-2 text-sm font-medium transition-all duration-300 hover:bg-green-50 rounded-lg relative group cursor-pointer"
                   >
                     {item.name}
                     <span className="absolute bottom-0 left-1/2 w-0 h-0.5 bg-green-600 transition-all duration-300 group-hover:w-full group-hover:left-0"></span>
@@ -94,10 +124,10 @@ const Header: React.FC = () => {
                     <div key={item.name} className="relative">
                       <a
                         href={item.href}
-                        className={`text-gray-700 hover:text-green-600 hover:bg-green-50 active:bg-green-100 block px-6 py-4 text-base font-medium transition-all duration-300 rounded-xl text-center relative group border border-transparent hover:border-green-200 active:scale-95 ${
+                        onClick={(e) => handleSmoothScroll(e, item.href)}
+                        className={`text-gray-700 hover:text-green-600 hover:bg-green-50 active:bg-green-100 block px-6 py-4 text-base font-medium transition-all duration-300 rounded-xl text-center relative group border border-transparent hover:border-green-200 active:scale-95 cursor-pointer ${
                           isMenuOpen ? "animate-in slide-in-from-left-5 fade-in" : ""
                         }`}
-                        onClick={() => setIsMenuOpen(false)}
                         style={{
                           animationDelay: `${index * 50}ms`,
                         }}
@@ -139,7 +169,10 @@ const Header: React.FC = () => {
               We design, develop, and deploy websites and apps that work for you.
             </p>
 
-            <button className="bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white font-semibold px-8 lg:px-12 py-4 lg:py-5 rounded-full text-base lg:text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-green-300 shadow-lg">
+            <button
+              onClick={handleStartProject}
+              className="bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white font-semibold px-8 lg:px-12 py-4 lg:py-5 rounded-full text-base lg:text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-green-300 shadow-lg"
+            >
               Start Your Project Today
             </button>
 

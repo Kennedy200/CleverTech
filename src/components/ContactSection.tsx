@@ -31,7 +31,7 @@ Project Type: ${formData.projectType}
 Message: ${formData.message}`
 
     const encodedMessage = encodeURIComponent(whatsappMessage)
-    const whatsappUrl = `https://wa.me/2347057233318?text=${encodedMessage}`
+    const whatsappUrl = `https://wa.me/2348083829831?text=${encodedMessage}`
 
     window.open(whatsappUrl, "_blank")
   }
@@ -152,10 +152,10 @@ Message: ${formData.message}`
                   <div>
                     <h4 className="text-lg font-semibold text-gray-900 mb-1">Email</h4>
                     <a
-                      href="mailto:hello@clevertech.agency"
+                      href="mailto:mitchellneret@gmail.com"
                       className="text-gray-600 hover:text-green-600 transition-colors"
                     >
-                      kennedychigozie883@gmail.com
+                      mitchellneret@gmail.com
                     </a>
                   </div>
                 </div>
@@ -169,7 +169,7 @@ Message: ${formData.message}`
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold text-gray-900 mb-1">Phone</h4>
-                    <p className="text-gray-600">+2347057233318</p>
+                    <p className="text-gray-600">+2348083829831</p>
                   </div>
                 </div>
 
